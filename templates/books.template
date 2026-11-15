@@ -4,6 +4,7 @@
             <table>
                 <tr>
                     <td><a href="https://www.goodreads.com/book/show/68003672-of-cabbages-and-kimchi" target="_blank" rel="noopener noreferrer" title="Of Cabbages and Kimchi - James Read"><img src="images/books/ofcabbagesandkimchi.jpg"/></a></td>
+                    <td><a href="https://www.goodreads.com/book/show/588495.Dracula" target="_blank" rel="noopener noreferrer" title="Dracula - Bram Stoker"><img src="images/books/dracula.jpg"/></a></td>
                 </tr>
             </table>
         </div>
@@ -80,7 +81,6 @@
                     <td><a href="https://www.goodreads.com/book/show/28409581-a-fire-upon-the-deep" target="_blank" rel="noopener noreferrer" title="A Fire Upon the Deep - Vernor Vinge"><img src="images/books/afireuponthedeep.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/10035073-true-grit" target="_blank" rel="noopener noreferrer" title="True Grit - Charles Portis"><img src="images/books/truegrit.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/19378389-a-clockwork-orange" target="_blank" rel="noopener noreferrer" title="A Clockwork Orange - Anthony Burgess"><img src="images/books/aclockworkorange.jpg"/></a></td>
-                    <td><a href="https://www.goodreads.com/book/show/588495.Dracula" target="_blank" rel="noopener noreferrer" title="Dracula - Bram Stoker"><img src="images/books/dracula.jpg"/></a></td>
                     <!-- Recommended by Sinead Gonley -->
                     <td><a href="https://www.goodreads.com/book/show/531764.The_Professor_and_the_Madman" target="_blank" rel="noopener noreferrer" title="The Professor and the Madman - Simon Winchester"><img src="images/books/professorandthemadman.jpg"/></a></td>
                 </tr>
