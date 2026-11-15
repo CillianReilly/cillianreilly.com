@@ -3,7 +3,7 @@
         <div class="content" style="max-height:170px">
             <table>
                 <tr>
-                    <td><a href="https://www.goodreads.com/book/show/24957036-the-butcher-boy" target="_blank" rel="noopener noreferrer" title="The Butcher Boy - Patrick McCabe"><img src="images/books/butcherboy.jpg"/></a></td>
+                    <td><a href="https://www.goodreads.com/book/show/68003672-of-cabbages-and-kimchi" target="_blank" rel="noopener noreferrer" title="Of Cabbages and Kimchi - James Read"><img src="images/books/ofcabbagesandkimchi.jpg"/></a></td>
                 </tr>
             </table>
         </div>
@@ -59,12 +59,12 @@
                     <td><a href="https://www.goodreads.com/book/show/243022200-the-nuclear-age" target="_blank" rel="noopener noreferrer" title="The Nuclear Age - Serhii Plokhy"><img src="images/books/nuclearage.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/332126.The_Art_of_the_Checkmate" target="_blank" rel="noopener noreferrer" title="The Art of the Checkmate - Georges Renaud, Victor Kahn"><img src="images/books/artofcheckmate.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/2407059.Why_Flip_a_Coin_?" target="_blank" rel="noopener noreferrer" title="Why Flip a Coin - H.W. Lewis"><img src="images/books/whyflipacoin.jpg"/></a></td>
-                    <td><a href="https://www.goodreads.com/book/show/68003672-of-cabbages-and-kimchi" target="_blank" rel="noopener noreferrer" title="Of Cabbages and Kimchi - James Read"><img src="images/books/ofcabbagesandkimchi.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/9830974.The_High_Cost_of_Free_Parking" target="_blank" rel="noopener noreferrer" title="The High Cost of Free Parking - Donald Shoup"><img src="images/books/highcostoffreeparking.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/11510733-make-the-bread-buy-the-butter" target="_blank" rel="noopener noreferrer" title="Make the Bread, Buy the Butter - Jennifer Reese"><img src="images/books/makethebreadbuythebutter.jpg"/></a></td>
+                    <td><a href="https://www.goodreads.com/book/show/3931154-ratio" target="_blank" rel="noopener noreferrer" title="Ratio - Michael Ruhlman"><img src="images/books/ratio.jpg"/></a></td>
                 </tr>
                 <tr>
-                    <td><a href="https://www.goodreads.com/book/show/3931154-ratio" target="_blank" rel="noopener noreferrer" title="Ratio - Michael Ruhlman"><img src="images/books/ratio.jpg"/></a></td>
+                    <!-- Recommended by Gopala Bhat -->
                     <td><a href="https://www.goodreads.com/book/show/36690518-utopia-for-realists" target="_blank" rel="noopener noreferrer" title="Utopia for Realists - Rutger Bregman"><img src="images/books/utopiaforrealists.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/242438369-braver-new-world" target="_blank" rel="noopener noreferrer" title="Braver New World - John Kampfner"><img src="images/books/bravernewworld.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/en/book/show/66499.The_Creature_from_Jekyll_Island" target="_blank" rel="noopener noreferrer" title="The Creature from Jekyll Island - G. Edward Griffin"><img src="images/books/creaturefromjekyllisland.jpg"/></a></td>
@@ -72,9 +72,9 @@
                     <td><a href="https://www.goodreads.com/book/show/51880082-networking-for-systems-administrators" target="_blank" rel="noopener noreferrer" title="Networking for System Adminstrators - Michael W. Lucas"><img src="images/books/networkingforsystemsadminstrators.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/246857106-the-from-scratch-kitchen" target="_blank" rel="noopener noreferrer" title="The From Scratch Kitchen - Bob Dickinson"><img src="images/books/fromscratchkitchen.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/883209.Master_and_Commander" target="_blank" rel="noopener noreferrer" title="Master and Commander - Patrick O'Brian"><img src="images/books/masterandcommander.jpg"/></a></td>
+                    <td><a href="https://www.goodreads.com/book/show/105760.Zodiac" target="_blank" rel="noopener noreferrer" title="Zodiac - Robert Graysmith"><img src="images/books/zodiac.jpg"/></a></td>
                 </tr>
                 <tr>
-                    <td><a href="https://www.goodreads.com/book/show/105760.Zodiac" target="_blank" rel="noopener noreferrer" title="Zodiac - Robert Graysmith"><img src="images/books/zodiac.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/202757.First_Contact" target="_blank" rel="noopener noreferrer" title="First Contact - Bob Connolly, Robin Anderson"><img src="images/books/firstcontact.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/240617.Tau_Zero" target="_blank" rel="noopener noreferrer" title="Tau Zero - Poul Anderson"><img src="images/books/tauzero.jpg"/></a></td>
                     <td><a href="https://www.goodreads.com/book/show/28409581-a-fire-upon-the-deep" target="_blank" rel="noopener noreferrer" title="A Fire Upon the Deep - Vernor Vinge"><img src="images/books/afireuponthedeep.jpg"/></a></td>
@@ -94,6 +94,7 @@
             <div class="content">
                 <table>
                     <tr>
+                    <td><a href="https://www.goodreads.com/book/show/24957036-the-butcher-boy" target="_blank" rel="noopener noreferrer" title="The Butcher Boy - Patrick McCabe"><img src="images/books/butcherboy.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/54870256-there-is-no-antimemetics-division" target="_blank" rel="noopener noreferrer" title="There is No Antimemetics Division - qntm"><img src="images/books/thereisnoantimemeticsdivision.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/25397185-hard-to-be-a-god" target="_blank" rel="noopener noreferrer" title="Hard to Be a God - Arkady & Boris Strugatsky"><img src="images/books/hardtobeagod.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/181133.And_Then_There_Were_None" target="_blank" rel="noopener noreferrer" title="And Then There Were None - Agatha Christie"><img src="images/books/andthentherewerenone.jpg"/></a></td>
