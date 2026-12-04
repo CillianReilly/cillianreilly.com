@@ -4,7 +4,6 @@
             <table>
                 <tr>
                     <td><a href="https://www.goodreads.com/book/show/68003672-of-cabbages-and-kimchi" target="_blank" rel="noopener noreferrer" title="Of Cabbages and Kimchi - James Read"><img src="images/books/ofcabbagesandkimchi.jpg"/></a></td>
-                    <td><a href="https://www.goodreads.com/book/show/588495.Dracula" target="_blank" rel="noopener noreferrer" title="Dracula - Bram Stoker"><img src="images/books/dracula.jpg"/></a></td>
                 </tr>
             </table>
         </div>
@@ -94,7 +93,8 @@
             <div class="content">
                 <table>
                     <tr>
-                    <td><a href="https://www.goodreads.com/book/show/24957036-the-butcher-boy" target="_blank" rel="noopener noreferrer" title="The Butcher Boy - Patrick McCabe"><img src="images/books/butcherboy.jpg"/></a></td>
+                        <td><a href="https://www.goodreads.com/book/show/588495.Dracula" target="_blank" rel="noopener noreferrer" title="Dracula - Bram Stoker"><img src="images/books/dracula.jpg"/></a></td>
+                        <td><a href="https://www.goodreads.com/book/show/24957036-the-butcher-boy" target="_blank" rel="noopener noreferrer" title="The Butcher Boy - Patrick McCabe"><img src="images/books/butcherboy.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/54870256-there-is-no-antimemetics-division" target="_blank" rel="noopener noreferrer" title="There is No Antimemetics Division - qntm"><img src="images/books/thereisnoantimemeticsdivision.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/25397185-hard-to-be-a-god" target="_blank" rel="noopener noreferrer" title="Hard to Be a God - Arkady & Boris Strugatsky"><img src="images/books/hardtobeagod.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/181133.And_Then_There_Were_None" target="_blank" rel="noopener noreferrer" title="And Then There Were None - Agatha Christie"><img src="images/books/andthentherewerenone.jpg"/></a></td>
