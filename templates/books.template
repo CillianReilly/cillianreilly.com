@@ -4,7 +4,8 @@
             <table>
                 <tr>
                     <td><a href="https://www.goodreads.com/book/show/68003672-of-cabbages-and-kimchi" target="_blank" rel="noopener noreferrer" title="Of Cabbages and Kimchi - James Read"><img src="images/books/ofcabbagesandkimchi.jpg"/></a></td>
-                </tr>
+                    <td><a href="https://www.goodreads.com/book/show/45415375-the-talented-mr-ripley" target="_blank" rel="noopener noreferrer" title="The Talented Mr. Ripley - Patricia Highsmith"><img src="images/books/talentedmrripley.jpg"/></a></td>
+                 </tr>
             </table>
         </div>
 
@@ -93,6 +94,7 @@
             <div class="content">
                 <table>
                     <tr>
+                        <td><a href="https://www.goodreads.com/book/show/40623024-epitaph-for-a-spy" target="_blank" rel="noopener noreferrer" title="Epitaph for a Spy - Eric Ambler"><img src="images/books/epitaphforaspy.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/588495.Dracula" target="_blank" rel="noopener noreferrer" title="Dracula - Bram Stoker"><img src="images/books/dracula.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/24957036-the-butcher-boy" target="_blank" rel="noopener noreferrer" title="The Butcher Boy - Patrick McCabe"><img src="images/books/butcherboy.jpg"/></a></td>
                         <td><a href="https://www.goodreads.com/book/show/54870256-there-is-no-antimemetics-division" target="_blank" rel="noopener noreferrer" title="There is No Antimemetics Division - qntm"><img src="images/books/thereisnoantimemeticsdivision.jpg"/></a></td>
